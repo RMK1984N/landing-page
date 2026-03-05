@@ -1,0 +1,1 @@
+now im going to create a landing page task in in the odin project
